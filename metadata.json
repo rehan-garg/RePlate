@@ -1,0 +1,6 @@
+{
+  "name": "RePlate",
+  "description": "Rescuing Food Before It Becomes Waste.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
